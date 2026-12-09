@@ -360,11 +360,11 @@
     "icon": "https://sbi.uy/assets/images/logos/logo-SBI.svg",
     "slug": "sbi-multiproducto",
     "status": "down",
-    "uptime": "98.82%",
-    "uptimeDay": "99.62%",
-    "uptimeWeek": "97.07%",
-    "uptimeMonth": "93.30%",
-    "uptimeYear": "99.43%",
+    "uptime": "98.80%",
+    "uptimeDay": "69.65%",
+    "uptimeWeek": "93.44%",
+    "uptimeMonth": "92.31%",
+    "uptimeYear": "99.35%",
     "time": 3203,
     "timeDay": 11477,
     "timeWeek": 6181,
@@ -380,7 +380,7 @@
       "2026-11-22": 1350,
       "2026-11-26": 40,
       "2026-12-02": 290,
-      "2026-12-09": 6
+      "2026-12-09": 437
     }
   },
   {
@@ -389,11 +389,11 @@
     "icon": "https://sbi.uy/assets/images/logos/logo-SBI.svg",
     "slug": "sbi-mi-auto",
     "status": "down",
-    "uptime": "99.92%",
-    "uptimeDay": "99.70%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "98.95%",
-    "uptimeYear": "99.91%",
+    "uptime": "99.89%",
+    "uptimeDay": "69.73%",
+    "uptimeWeek": "95.68%",
+    "uptimeMonth": "97.97%",
+    "uptimeYear": "99.83%",
     "time": 700,
     "timeDay": 10001,
     "timeWeek": 4231,
@@ -404,7 +404,7 @@
       "2026-11-12": 18,
       "2026-11-19": 396,
       "2026-11-26": 39,
-      "2026-12-09": 4
+      "2026-12-09": 436
     }
   },
   {
@@ -413,11 +413,11 @@
     "icon": "https://sbi.uy/assets/images/logos/logo-SBI.svg",
     "slug": "sbi-backoffice",
     "status": "down",
-    "uptime": "99.83%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "98.97%",
-    "uptimeYear": "99.91%",
+    "uptime": "99.80%",
+    "uptimeDay": "69.82%",
+    "uptimeWeek": "95.69%",
+    "uptimeMonth": "97.98%",
+    "uptimeYear": "99.83%",
     "time": 703,
     "timeDay": 9981,
     "timeWeek": 4242,
@@ -428,7 +428,7 @@
       "2026-11-12": 17,
       "2026-11-19": 395,
       "2026-11-26": 38,
-      "2026-12-09": 3
+      "2026-12-09": 435
     }
   },
   {
@@ -437,11 +437,11 @@
     "icon": "https://sbi.uy/assets/images/logos/logo-SBI.svg",
     "slug": "sbi-autogestion",
     "status": "down",
-    "uptime": "99.83%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "98.98%",
-    "uptimeYear": "99.91%",
+    "uptime": "99.80%",
+    "uptimeDay": "69.90%",
+    "uptimeWeek": "95.70%",
+    "uptimeMonth": "97.99%",
+    "uptimeYear": "99.83%",
     "time": 670,
     "timeDay": 10027,
     "timeWeek": 2824,
@@ -451,7 +451,7 @@
       "2026-11-12": 16,
       "2026-11-19": 394,
       "2026-11-26": 37,
-      "2026-12-09": 2
+      "2026-12-09": 433
     }
   },
   {
@@ -460,11 +460,11 @@
     "icon": "https://sbi.uy/assets/images/logos/logo-SBI.svg",
     "slug": "sbi-corredores",
     "status": "down",
-    "uptime": "99.92%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.03%",
-    "uptimeYear": "99.92%",
+    "uptime": "99.90%",
+    "uptimeDay": "69.98%",
+    "uptimeWeek": "95.71%",
+    "uptimeMonth": "98.05%",
+    "uptimeYear": "99.84%",
     "time": 605,
     "timeDay": 10093,
     "timeWeek": 2861,
@@ -473,7 +473,7 @@
     "dailyMinutesDown": {
       "2026-11-19": 390,
       "2026-11-26": 33,
-      "2026-12-09": 1
+      "2026-12-09": 432
     }
   },
   {
@@ -481,20 +481,20 @@
     "url": "https://payments.sbi.uy",
     "icon": "https://sbi.uy/assets/images/logos/logo-SBI.svg",
     "slug": "sbi-payments",
-    "status": "down",
-    "uptime": "99.81%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.99%",
+    "status": "up",
+    "uptime": "99.79%",
+    "uptimeDay": "70.04%",
+    "uptimeWeek": "95.72%",
+    "uptimeMonth": "98.86%",
+    "uptimeYear": "99.90%",
     "time": 351,
-    "timeDay": 280,
-    "timeWeek": 368,
-    "timeMonth": 363,
-    "timeYear": 351,
+    "timeDay": 401,
+    "timeWeek": 398,
+    "timeMonth": 372,
+    "timeYear": 352,
     "dailyMinutesDown": {
       "2026-11-19": 70,
-      "2026-12-09": 1
+      "2026-12-09": 431
     }
   },
   {
