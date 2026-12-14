@@ -359,16 +359,16 @@
     "url": "https://sbi.uy",
     "icon": "https://sbi.uy/assets/images/logos/logo-SBI.svg",
     "slug": "sbi-multiproducto",
-    "status": "down",
-    "uptime": "98.74%",
-    "uptimeDay": "84.98%",
-    "uptimeWeek": "85.39%",
-    "uptimeMonth": "89.99%",
-    "uptimeYear": "99.15%",
-    "time": 3349,
-    "timeDay": 15081,
-    "timeWeek": 8922,
-    "timeMonth": 6664,
+    "status": "up",
+    "uptime": "98.70%",
+    "uptimeDay": "32.58%",
+    "uptimeWeek": "77.90%",
+    "uptimeMonth": "88.27%",
+    "uptimeYear": "99.01%",
+    "time": 3352,
+    "timeDay": 12205,
+    "timeWeek": 8588,
+    "timeMonth": 6601,
     "timeYear": 3542,
     "dailyMinutesDown": {
       "2025-12-24": 21,
@@ -384,7 +384,7 @@
       "2026-12-10": 43,
       "2026-12-12": 772,
       "2026-12-13": 215,
-      "2026-12-14": 1
+      "2026-12-14": 755
     }
   },
   {
