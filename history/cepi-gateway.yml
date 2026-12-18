@@ -1,7 +1,7 @@
 url: http://api-cau-prod.switch.com.uy/api/health/liveness
 status: up
 code: 200
-responseTime: 533
-lastUpdated: 2026-12-17T23:05:20.423Z
+responseTime: 649
+lastUpdated: 2026-12-18T23:05:28.128Z
 startTime: 2022-02-02T15:49:13.000Z
 generator: Upptime <https://github.com/upptime/upptime>
