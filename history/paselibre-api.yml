@@ -1,7 +1,7 @@
 url: https://api.paselibre.uy/api/health/liveness
 status: up
 code: 200
-responseTime: 245
-lastUpdated: 2026-12-20T23:06:29.491Z
+responseTime: 305
+lastUpdated: 2026-12-21T23:06:02.259Z
 startTime: 2023-08-04T17:41:25.000Z
 generator: Upptime <https://github.com/upptime/upptime>
