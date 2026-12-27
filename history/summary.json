@@ -514,14 +514,14 @@
     "url": "http://web-cau-prod.switch.com.uy",
     "icon": "https://icons.duckduckgo.com/ip3/web-cau-prod.switch.com.uy.ico",
     "slug": "cepi-web-site",
-    "status": "up",
+    "status": "down",
     "uptime": "99.76%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.84%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "99.62%",
+    "uptimeWeek": "99.79%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.96%",
-    "time": 690,
-    "timeDay": 928,
+    "time": 688,
+    "timeDay": 1001,
     "timeWeek": 674,
     "timeMonth": 623,
     "timeYear": 673,
@@ -529,7 +529,8 @@
       "2026-03-30": 33,
       "2026-05-20": 96,
       "2026-11-07": 53,
-      "2026-12-25": 16
+      "2026-12-25": 16,
+      "2026-12-27": 5
     }
   },
   {
@@ -537,21 +538,22 @@
     "url": "http://api-cau-prod.switch.com.uy/api/health/liveness",
     "icon": "https://icons.duckduckgo.com/ip3/api-cau-prod.switch.com.uy.ico",
     "slug": "cepi-gateway",
-    "status": "up",
+    "status": "down",
     "uptime": "99.76%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 699,
-    "timeDay": 782,
+    "time": 700,
+    "timeDay": 865,
     "timeWeek": 660,
     "timeMonth": 625,
     "timeYear": 724,
     "dailyMinutesDown": {
       "2026-03-30": 33,
       "2026-05-20": 96,
-      "2026-11-07": 47
+      "2026-11-07": 47,
+      "2026-12-27": 1
     }
   }
 ]
